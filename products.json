@@ -1,0 +1,240 @@
+[
+ {
+  "id": 1000,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 15 Plus",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 390000,
+  "stock": true,
+  "images": [
+   "images/products/deal-01.webp"
+  ],
+  "easy": 150000,
+  "note": "87% battery health",
+  "deal": true,
+  "pop": 0
+ },
+ {
+  "id": 1001,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 15 Plus",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 400000,
+  "stock": true,
+  "images": [
+   "images/products/deal-02.webp"
+  ],
+  "easy": 175000,
+  "note": "Physical dual SIM \u00b7 87% battery health",
+  "deal": true,
+  "pop": 1
+ },
+ {
+  "id": 1002,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 15 Pro Max",
+  "cond": "Used",
+  "storage": "512GB",
+  "price": 500000,
+  "stock": true,
+  "images": [
+   "images/products/deal-03.webp"
+  ],
+  "easy": 200000,
+  "note": "Factory unlocked \u00b7 Changed screen",
+  "deal": true,
+  "pop": 2
+ },
+ {
+  "id": 1003,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 14 Pro Max",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 265000,
+  "stock": true,
+  "images": [
+   "images/products/deal-04.webp"
+  ],
+  "easy": 0,
+  "note": "Network locked \u00b7 88% battery health \u00b7 Line on screen \u00b7 Face ID working",
+  "deal": true,
+  "pop": 3
+ },
+ {
+  "id": 1004,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 14 Pro Max",
+  "cond": "Used",
+  "storage": "256GB",
+  "price": 300000,
+  "stock": true,
+  "images": [
+   "images/products/deal-05.webp"
+  ],
+  "easy": 150000,
+  "note": "Factory unlocked \u00b7 Changed battery \u00b7 Changed screen",
+  "deal": true,
+  "pop": 4
+ },
+ {
+  "id": 1005,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 16 Pro",
+  "cond": "Used",
+  "storage": "256GB",
+  "price": 500000,
+  "stock": true,
+  "images": [
+   "images/products/deal-06.webp"
+  ],
+  "easy": 250000,
+  "note": "Locked (WiFi only) \u00b7 88% battery health",
+  "deal": true,
+  "pop": 5
+ },
+ {
+  "id": 1006,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 14 Pro",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 350000,
+  "stock": true,
+  "images": [
+   "images/products/deal-07.webp"
+  ],
+  "easy": 150000,
+  "note": "eSIM unlocked \u00b7 75% battery health",
+  "deal": true,
+  "pop": 6
+ },
+ {
+  "id": 1007,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 14 Pro",
+  "cond": "Used",
+  "storage": "256GB",
+  "price": 330000,
+  "stock": true,
+  "images": [
+   "images/products/deal-08.webp"
+  ],
+  "easy": 150000,
+  "note": "Factory unlocked \u00b7 Changed battery \u00b7 Changed screen",
+  "deal": true,
+  "pop": 7
+ },
+ {
+  "id": 1008,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 14 Pro",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 299000,
+  "stock": true,
+  "images": [
+   "images/products/deal-09.webp"
+  ],
+  "easy": 120000,
+  "note": "Factory unlocked \u00b7 Changed camera \u00b7 Changed battery",
+  "deal": true,
+  "pop": 8
+ },
+ {
+  "id": 1009,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 13",
+  "cond": "Used",
+  "storage": "256GB",
+  "price": 250000,
+  "stock": true,
+  "images": [
+   "images/products/deal-10.webp"
+  ],
+  "easy": 100000,
+  "note": "Factory unlocked \u00b7 77% battery health",
+  "deal": true,
+  "pop": 9
+ },
+ {
+  "id": 1010,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 11 Pro",
+  "cond": "Used",
+  "storage": "64GB",
+  "price": 250000,
+  "stock": true,
+  "images": [
+   "images/products/deal-11.webp"
+  ],
+  "easy": 100000,
+  "note": "Factory unlocked",
+  "deal": true,
+  "pop": 10
+ },
+ {
+  "id": 1011,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 15",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 300000,
+  "stock": true,
+  "images": [
+   "images/products/deal-12.webp"
+  ],
+  "easy": 150000,
+  "note": "WiFi only (locked) \u00b7 85% battery health",
+  "deal": true,
+  "pop": 11
+ },
+ {
+  "id": 1012,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 16e",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 300000,
+  "stock": true,
+  "images": [
+   "images/products/deal-13.webp"
+  ],
+  "easy": 130000,
+  "note": "eSIM locked (WiFi only)",
+  "deal": true,
+  "pop": 12
+ },
+ {
+  "id": 1013,
+  "cat": "phones",
+  "brand": "Apple",
+  "name": "iPhone 13",
+  "cond": "Used",
+  "storage": "128GB",
+  "price": 320000,
+  "stock": true,
+  "images": [
+   "images/products/deal-14.webp"
+  ],
+  "easy": 150000,
+  "note": "88% battery health \u00b7 Neatness 9/10",
+  "deal": true,
+  "pop": 13
+ }
+]
